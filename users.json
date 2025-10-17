@@ -1,0 +1,42 @@
+{
+    "2477479872": {
+        "full_name": "Imam",
+        "account_number": "2477479872",
+        "pin_hash": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+        "balance": 0,
+        "transactions": [],
+        "created_at": "2025-10-16T12:42:41.420122"
+    },
+    "2068535709": {
+        "full_name": "muhm",
+        "account_number": "2068535709",
+        "pin_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "balance": 99989900,
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 100000000,
+                "timestamp": "2025-10-16T13:05:56.513833"
+            },
+            {
+                "type": "withdraw",
+                "amount": 100,
+                "timestamp": "2025-10-16T13:06:12.637226"
+            },
+            {
+                "type": "withdraw",
+                "amount": 10000,
+                "timestamp": "2025-10-16T13:34:55.288665"
+            }
+        ],
+        "created_at": "2025-10-16T12:45:17.209191"
+    },
+    "2925933773": {
+        "full_name": "zaks",
+        "account_number": "2925933773",
+        "pin_hash": "315ef9b31f21c15d6dc3cd731a7dbfa3ddba2d29ba05f638cf89c850f1d20fbf",
+        "balance": 0,
+        "transactions": [],
+        "created_at": "2025-10-16T12:48:09.310283"
+    }
+}
